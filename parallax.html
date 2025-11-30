@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parallax on Mac</title>
+  <style>
+    /* Reset & base fonts */
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { font-family: -apple-system, system-ui, Arial, sans-serif; color: #222; line-height: 1.6; }
+
+    /* Parallax sections */
+    .parallax {
+      min-height: 100vh;                 /* full screen height */
+      background-attachment: fixed;      /* the key for desktop parallax */
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+
+    /* Dark overlay for readable text */
+    .overlay {
+      width: 100%; height: 100%;
+      background: linear-gradient(#0006, #0003 60%, #0006);
+      display: grid; place-items: center;
+      text-align: center; padding: 24px;
+    }
+    .overlay h1, .overlay h2, .overlay p { color: #fff; margin: 8px 0; }
+
+    /* Regular content blocks between parallax scenes */
+    .content {
+      max-width: 900px;
+      margin: 0 auto; padding: 64px 20px;
+      background: #fff;
+    }
+    .content h2 { margin-top: 0; }
+
+    /* Button style */
+    a.btn {
+      display: inline-block; padding: 10px 16px; border-radius: 6px;
+      background: #fff; color: #111; text-decoration: none; margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scene 1 -->
+  <section class="parallax" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=60');">
+    <div class="overlay">
+      <div>
+        <h1>My Parallax Website</h1>
+        <p>Scroll to see the background move slower than the page.</p>
+        <a class="btn" href="#about">Learn more</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section id="about" class="content">
+    <h2>About</h2>
+    <p>This is an example project made by myself - <strong>Noman Azhar</strong>.</p>
+  </section>
+
+  <!-- Scene 2 -->
+  <section class="parallax" style="background-image:url('https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1600&q=60');">
+    <div class="overlay"><h2>Nice Scene</h2></div>
+  </section>
+
+  <!-- Content -->
+  <section class="content">
+    <h2>Gallery / Info</h2>
+    <p>
+      Beauty lies in the details—the way the sky meets the sea,  
+      the calm rhythm of waves, and the gentle flow of time.  
+      A parallax site brings that same feeling of depth,  
+      letting your story unfold with elegance as you scroll.  
+    </p>
+  </section>
+
+  <!-- Scene 3 -->
+  <section class="parallax" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=60');">
+    <div class="overlay"><h2>Another Section</h2></div>
+  </section>
+
+  <!-- Content -->
+  <section class="content">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:Noman.azhar@students.mccc.edu">Noman.azhar@students.mccc.edu</a></p>
+  </section>
+
+</body>
+</html>
